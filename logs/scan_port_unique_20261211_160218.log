@@ -1,0 +1,13 @@
+============================================================
+JOURNAL D'ACTIVITÉ — AMERICAN HOSPITAL (SCAN_PORT_UNIQUE)
+Date   : 2026-12-11
+Heure  : 16:02:18
+Cible  : 127.0.0.1:70000 (TCP)
+============================================================
+
+[16:02:18] [ERREUR] Échec sur 127.0.0.1:70000 -> Le numéro de port doit être compris entre 0 et 65535.
+
+------------------------------------------------------------
+Bilan : Échec du scan port unique
+Temps d'exécution total : 0.0031 secondes
+============================================================

@@ -1,0 +1,20 @@
+============================================================
+JOURNAL D'ACTIVITÉ — AMERICAN HOSPITAL (SCAN_MULTI_VLANS)
+Date   : 2026-12-11
+Heure  : 16:00:12
+Cible  : 127.0.0.0/30, 192.168.1.0/29
+============================================================
+
+[16:00:12] 
+--- Sous-réseau / VLAN : 127.0.0.0/30 ---
+[16:00:12] Réseau : 127.0.0.0/30 (IPv4) | Broadcast : 127.0.0.3 | Hôtes à scanner : 2
+[16:00:12] [ACTIF] IP : 127.0.0.1 | Machine : DMNP14S
+[16:00:17] [ACTIF] IP : 127.0.0.2 | Machine : Non résolu
+[16:00:17] 
+--- Sous-réseau / VLAN : 192.168.1.0/29 ---
+[16:00:17] Réseau : 192.168.1.0/29 (IPv4) | Broadcast : 192.168.1.7 | Hôtes à scanner : 6
+
+------------------------------------------------------------
+Bilan : Scan complet de 2 VLAN(s) — 2 hôte(s) actif(s) au total
+Temps d'exécution total : 7.1126 secondes
+============================================================

@@ -1,0 +1,30 @@
+============================================================
+JOURNAL D'ACTIVITÉ — AMERICAN HOSPITAL (SCAN_PLAGE_PORTS)
+Date   : 2026-12-11
+Heure  : 15:42:37
+Cible  : 127.0.0.1 [1-65535] (TCP)
+============================================================
+
+[15:44:18] Cible : 127.0.0.1 (127.0.0.1) | Plage : [1-65535] | Mode : incrementiel | Protocole : TCP | Threads : 200
+[15:44:18] Port 135 : Ouvert en écoute
+[15:44:18] Port 445 : Ouvert en écoute
+[15:44:18] Port 902 : Ouvert en écoute
+[15:44:18] Port 912 : Ouvert en écoute
+[15:44:18] Port 5040 : Ouvert en écoute
+[15:44:18] Port 5357 : Ouvert en écoute
+[15:44:18] Port 6463 : Ouvert en écoute
+[15:44:18] Port 7680 : Ouvert en écoute
+[15:44:18] Port 49664 : Ouvert en écoute
+[15:44:18] Port 49665 : Ouvert en écoute
+[15:44:18] Port 49666 : Ouvert en écoute
+[15:44:18] Port 49667 : Ouvert en écoute
+[15:44:18] Port 49669 : Ouvert en écoute
+[15:44:18] Port 49671 : Ouvert en écoute
+[15:44:18] Port 50618 : Ouvert en écoute
+[15:44:18] Port 52407 : Ouvert en écoute
+[15:44:18] Port 64172 : Ouvert en écoute
+
+------------------------------------------------------------
+Bilan : 17 port(s) ouvert(s) détecté(s) : [135, 445, 902, 912, 5040, 5357, 6463, 7680, 49664, 49665, 49666, 49667, 49669, 49671, 50618, 52407, 64172]
+Temps d'exécution total : 100.6587 secondes
+============================================================

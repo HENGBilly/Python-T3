@@ -1,0 +1,16 @@
+============================================================
+JOURNAL D'ACTIVITÉ — AMERICAN HOSPITAL (BENCHMARK_RESEAU)
+Date   : 2026-12-11
+Heure  : 16:01:05
+Cible  : 192.168.1.0/28
+============================================================
+
+[16:01:05] --- Début test SÉQUENTIEL (1 thread) ---
+[16:01:05] Réseau : 192.168.1.0/28 (IPv4) | Broadcast : 192.168.1.15 | Hôtes à scanner : 14
+[16:01:33] --- Début test MULTITHREADÉ (40 threads) ---
+[16:01:33] Réseau : 192.168.1.0/28 (IPv4) | Broadcast : 192.168.1.15 | Hôtes à scanner : 14
+
+------------------------------------------------------------
+Bilan : Temps séquentiel : 28.07s | Temps multithread (40 threads) : 1.98s | Accélération : x14.14
+Temps d'exécution total : 30.0583 secondes
+============================================================

@@ -1,0 +1,21 @@
+============================================================
+JOURNAL D'ACTIVITÉ — AMERICAN HOSPITAL (BENCHMARK_PORTS)
+Date   : 2026-12-11
+Heure  : 15:41:35
+Cible  : 127.0.0.1 [130-149] (TCP)
+============================================================
+
+[15:41:35] --- [1/2] Exécution SÉQUENTIELLE (1 thread) ---
+[15:41:40] Cible : 127.0.0.1 (127.0.0.1) | Plage : [130-149] | Mode : incrementiel | Protocole : TCP | Threads : 1
+[15:41:40] Port 135 : Ouvert en écoute
+[15:41:40] Bilan intermédiaire (1 thread(s)) : 1 port(s) ouvert(s) détecté(s) : [135] en 5.5868s
+[15:41:40] 
+--- [2/2] Exécution MULTITHREADÉE (20 threads) ---
+[15:41:41] Cible : 127.0.0.1 (127.0.0.1) | Plage : [130-149] | Mode : incrementiel | Protocole : TCP | Threads : 20
+[15:41:41] Port 135 : Ouvert en écoute
+[15:41:41] Bilan intermédiaire (20 thread(s)) : 1 port(s) ouvert(s) détecté(s) : [135] en 0.3111s
+
+------------------------------------------------------------
+Bilan : Sans thread : 5.5868s | Avec 20 threads : 0.3111s | Gain : 5.2757s
+Temps d'exécution total : 5.8979 secondes
+============================================================

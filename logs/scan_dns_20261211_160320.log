@@ -1,0 +1,13 @@
+============================================================
+JOURNAL D'ACTIVITÉ — AMERICAN HOSPITAL (SCAN_DNS)
+Date   : 2026-12-11
+Heure  : 16:03:20
+Cible  : machine-inexistante-ah.local
+============================================================
+
+[16:03:22] [DNS] Erreur : Nom de machine ou URL inexistant (machine-inexistante-ah.local)
+
+------------------------------------------------------------
+Bilan : Résolution DNS de machine-inexistante-ah.local
+Temps d'exécution total : 1.2703 secondes
+============================================================
