@@ -1,0 +1,17 @@
+============================================================
+JOURNAL D'ACTIVITÉ — AMERICAN HOSPITAL (CHAT_CLIENT_ADMIN_RENNES)
+Date   : 2026-12-11
+Heure  : 19:57:26
+Cible  : 127.0.0.1:12810
+============================================================
+
+[19:57:26] Connexion etablie en tant que Admin_Rennes
+[19:57:26] Recu : Bienvenue sur le chat AH, Admin_Rennes ! Tapez FIN pour quitter.
+[19:57:33] Envoye (Admin_Rennes) : test
+[19:57:42] Envoye (Admin_Rennes) : FIN
+[19:57:42] Deconnexion par le serveur central
+
+------------------------------------------------------------
+Bilan : Fin de session client Admin_Rennes
+Temps d'exécution total : 16.8300 secondes
+============================================================

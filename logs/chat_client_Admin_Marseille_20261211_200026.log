@@ -1,0 +1,11 @@
+============================================================
+JOURNAL D'ACTIVITÉ — AMERICAN HOSPITAL (CHAT_CLIENT_ADMIN_MARSEILLE)
+Date   : 2026-12-11
+Heure  : 20:00:26
+Cible  : ::1:12810
+============================================================
+
+[20:00:26] Connexion etablie en tant que Admin_Marseille
+[20:00:26] Recu : Bienvenue sur le chat AH, Admin_Marseille ! Tapez FIN pour quitter.
+[20:01:15] Envoye (Admin_Marseille) : C:\Users\hugoj\AppData\Roaming\uv\python\cpython-3.15.2-windows-x86_64-none\python.exe "e:\Projet python\Python-T3\chat\chat_client.py"
+[20:01:20] Envoye (Admin_Marseille) : C:\Users\hugoj\AppData\Roaming\uv\python\cpython-3.15.2-windows-x86_64-none\python.exe "e:\Projet python\Python-T3\chat\chat_client.py"

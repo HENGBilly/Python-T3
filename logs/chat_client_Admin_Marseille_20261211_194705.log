@@ -1,0 +1,20 @@
+============================================================
+JOURNAL D'ACTIVITÉ — AMERICAN HOSPITAL (CHAT_CLIENT_ADMIN_MARSEILLE)
+Date   : 2026-12-11
+Heure  : 19:47:05
+Cible  : 127.0.0.1:12810
+============================================================
+
+[19:47:05] Connexion etablie en tant que Admin_Marseille
+[19:47:05] Recu : Bienvenue sur le chat AH, Admin_Marseille ! Tapez FIN pour quitter.
+[19:47:25] Envoye (Admin_Marseille) : C:\Users\hugoj\AppData\Roaming\uv\python\cpython-3.15.2-windows-x86_64-none\python.exe "e:\Projet python\Python-T3\chat\chat_client.py"
+[19:47:44] Envoye (Admin_Marseille) : hello
+[19:48:13] Envoye (Admin_Marseille) : C:\Users\hugoj\AppData\Roaming\uv\python\cpython-3.15.2-windows-x86_64-none\python.exe "e:\Projet python\Python-T3\chat\chat_client.py"
+[19:48:16] Envoye (Admin_Marseille) : C:\Users\hugoj\AppData\Roaming\uv\python\cpython-3.15.2-windows-x86_64-none\python.exe "e:\Projet python\Python-T3\chat\chat_client.py"
+[19:57:00] Envoye (Admin_Marseille) : FIN
+[19:57:00] Deconnexion par le serveur central
+
+------------------------------------------------------------
+Bilan : Fin de session client Admin_Marseille
+Temps d'exécution total : 595.4200 secondes
+============================================================

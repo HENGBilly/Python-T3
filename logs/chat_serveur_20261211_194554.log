@@ -1,0 +1,17 @@
+============================================================
+JOURNAL D'ACTIVITÉ — AMERICAN HOSPITAL (CHAT_SERVEUR)
+Date   : 2026-12-11
+Heure  : 19:45:54
+Cible  : 127.0.0.1:12810
+============================================================
+
+[19:45:54] Demarrage serveur chat sur 127.0.0.1:12810
+[19:47:05] [19:47:05] [Admin_Marseille] : Admin_Marseille (127.0.0.1) a rejoint le chat.
+[19:47:25] [19:47:25] [Admin_Marseille] : C:\Users\hugoj\AppData\Roaming\uv\python\cpython-3.15.2-windows-x86_64-none\python.exe "e:\Projet python\Python-T3\chat\chat_client.py"
+[19:47:44] [19:47:44] [Admin_Marseille] : hello
+[19:48:13] [19:48:13] [Admin_Marseille] : C:\Users\hugoj\AppData\Roaming\uv\python\cpython-3.15.2-windows-x86_64-none\python.exe "e:\Projet python\Python-T3\chat\chat_client.py"
+[19:48:16] [19:48:16] [Admin_Marseille] : C:\Users\hugoj\AppData\Roaming\uv\python\cpython-3.15.2-windows-x86_64-none\python.exe "e:\Projet python\Python-T3\chat\chat_client.py"
+[19:57:00] [19:57:00] [SERVEUR] : Admin_Marseille a quitte le chat.
+[19:57:26] [19:57:26] [Admin_Rennes] : Admin_Rennes (127.0.0.1) a rejoint le chat.
+[19:57:33] [19:57:33] [Admin_Rennes] : test
+[19:57:42] [19:57:42] [SERVEUR] : Admin_Rennes a quitte le chat.
