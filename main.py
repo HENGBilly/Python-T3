@@ -1,6 +1,8 @@
 import sys
 import socket
 
+from config import CHAT_HOST_IPV4, CHAT_PORT
+
 # Import du Module A (Scan de ports)
 from modules.port_scanner import (
     scanner_port_unique,
@@ -19,6 +21,10 @@ from modules.network_scanner import (
     scanner_multi_vlans,
     comparer_performances_reseau
 )
+
+# Import du Module C (Chat interne multi-sites)
+from chat.chat_server import demarrer_serveur
+from chat.chat_client import lancer_client
 
 
 def afficher_banniere_legale():
@@ -71,26 +77,15 @@ def menu_module_a():
                 print(f"-> Temps : {res['duree']}s | Log : logs/{res['log']}")
 
             elif choix == "3":
-                print("\n--- MODULE C : CHAT INTERNE MULTI-SITES ---")
-                print("Pour simuler les 4 sites, ouvrez 4 terminaux dans Python-T3 :")
-                print("  - Terminal 1 (Serveur Paris) : python chat/chat_server.py")
-                print("  - Terminaux 2 à 4 (Clients)  : python chat/chat_client.py")
-                print("\n1. Démarrer le serveur de chat maintenant (Siège Paris)")
-                print("2. Démarrer un client de chat maintenant (Site régional)")
-                print("0. Retour au menu principal")
+                cible = input("IP ou nom d'hôte cible : ").strip()
+                proto = input("Protocole [TCP/UDP] (défaut TCP) : ").strip().upper() or "TCP"
+                mode = input("Mode [incrementiel/aleatoire] (défaut incrementiel) : ").strip().lower() or "incrementiel"
+                nb_threads = int(input("Nombre de threads (défaut 100) : ").strip() or "100")
 
-            sous_choix = input("Votre choix : ").strip()
-            if sous_choix == "1":
-              from chat.chat_server import demarrer_serveur
-              from config import CHAT_HOST_IPV4, CHAT_PORT
-              hote = input(f"IP d'écoute [{CHAT_HOST_IPV4} ou ::1] : ").strip() or CHAT_HOST_IPV4
-              demarrer_serveur(hote, CHAT_PORT)
-            elif sous_choix == "2":
-              from chat.chat_client import lancer_client
-              from config import CHAT_HOST_IPV4, CHAT_PORT
-              pseudo = input("Votre pseudo (ex: Admin_Marseille) : ").strip() or "Admin_Site"
-              hote = input(f"IP du serveur Paris [{CHAT_HOST_IPV4} ou ::1] : ").strip() or CHAT_HOST_IPV4
-              lancer_client(hote, CHAT_PORT, pseudo)
+                print("Scan complet des 65 535 ports en cours...")
+                res = scanner_tous_les_ports(cible, nb_threads=nb_threads, proto=proto, mode=mode)
+                print(f"\n-> Ports ouverts ({len(res['ports_ouverts'])}) : {res['ports_ouverts']}")
+                print(f"-> Temps total : {res['duree']}s | Log : logs/{res['log']}")
 
             elif choix == "4":
                 cible = input("IP ou nom d'hôte cible (ex: 127.0.0.1) : ").strip()
@@ -175,6 +170,28 @@ def menu_module_b():
             print(f"[ERREUR] {e}")
 
 
+def menu_module_c():
+    """Sous-menu interactif pour le Module C (Chat interne multi-sites)."""
+    print("\n--- MODULE C : CHAT INTERNE MULTI-SITES ---")
+    print("Pour simuler l'architecture complète, ouvrez 4 terminaux dans Python-T3 :")
+    print("  - Terminal 1 (Serveur Paris) : python chat/chat_server.py")
+    print("  - Terminaux 2 à 4 (Clients)  : python chat/chat_client.py")
+    print("\n1. Démarrer le serveur de chat maintenant (Siège Paris)")
+    print("2. Démarrer un client de chat maintenant (Site régional)")
+    print("0. Retour au menu principal")
+
+    sous_choix = input("Votre choix : ").strip()
+    if sous_choix == "1":
+        hote = input(f"IP d'écoute [{CHAT_HOST_IPV4} ou ::1] : ").strip() or CHAT_HOST_IPV4
+        demarrer_serveur(hote, CHAT_PORT)
+    elif sous_choix == "2":
+        pseudo = input("Votre pseudo (ex: Admin_Marseille) : ").strip() or "Admin_Site"
+        hote = input(f"IP du serveur Paris [{CHAT_HOST_IPV4} ou ::1] : ").strip() or CHAT_HOST_IPV4
+        lancer_client(hote, CHAT_PORT, pseudo)
+    elif sous_choix != "0":
+        print("Choix invalide.")
+
+
 def main():
     afficher_banniere_legale()
 
@@ -182,7 +199,7 @@ def main():
         print("\n================ MENU PRINCIPAL ADMIN AH ================")
         print("1. [Module A] Scan de ports (IPv4 / IPv6, TCP / UDP)")
         print("2. [Module B] Scan réseau, DNS, Reverse DNS & VLANs")
-        print("3. [Module C] Chat interne multi-sites (Info lancement)")
+        print("3. [Module C] Chat interne multi-sites (Serveur / Clients)")
         print("0. Quitter la boîte à outils")
 
         choix = input("Sélectionnez un module : ").strip()
@@ -192,9 +209,7 @@ def main():
         elif choix == "2":
             menu_module_b()
         elif choix == "3":
-            print("\n[INFO CHAT INTERNE]")
-            print("1. Lancez d'abord le serveur (Paris) : python chat/chat_server.py")
-            print("2. Lancez ensuite les 3 clients distants : python chat/chat_client.py")
+            menu_module_c()
         elif choix == "0":
             print("Fermeture de la boîte à outils d'administration. Au revoir.")
             sys.exit(0)

@@ -1,0 +1,16 @@
+============================================================
+JOURNAL D'ACTIVITÉ — AMERICAN HOSPITAL (CHAT_CLIENT_ADMIN_MARSEILLE)
+Date   : 2026-12-12
+Heure  : 13:25:40
+Cible  : 127.0.0.1:12810
+============================================================
+
+[13:25:40] Connexion etablie en tant que Admin_Marseille
+[13:25:40] Recu : Bienvenue sur le chat AH, Admin_Marseille ! Tapez FIN pour quitter.
+[13:25:44] Envoye (Admin_Marseille) : FIN
+[13:25:44] Deconnexion par le serveur central
+
+------------------------------------------------------------
+Bilan : Fin de session client Admin_Marseille
+Temps d'exécution total : 4.2000 secondes
+============================================================

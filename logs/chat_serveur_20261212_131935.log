@@ -1,0 +1,21 @@
+============================================================
+JOURNAL D'ACTIVITÉ — AMERICAN HOSPITAL (CHAT_SERVEUR)
+Date   : 2026-12-12
+Heure  : 13:19:35
+Cible  : 127.0.0.1:12810
+============================================================
+
+[13:19:35] Demarrage serveur chat sur 127.0.0.1:12810
+[13:21:44] [13:21:44] [Admin_Grenoble] : Admin_Grenoble (127.0.0.1) a rejoint le chat.
+[13:21:54] [13:21:54] [Admin_Grenoble] : bonjour je suis l'admin de grenoble
+[13:23:07] [13:23:07] [Admin_Rennes] : Admin_Rennes (127.0.0.1) a rejoint le chat.
+[13:23:12] [13:23:12] [Admin_Rennes] : Hy
+[13:23:47] [13:23:47] [Admin_Marseille] : Admin_Marseille (127.0.0.1) a rejoint le chat.
+[13:23:55] [13:23:55] [Admin_Marseille] : hello
+[13:24:31] Connexion refusee (limite atteinte) : 127.0.0.1
+[13:25:16] Connexion refusee (limite atteinte) : 127.0.0.1
+[13:25:23] [13:25:23] [SERVEUR] : Admin_Marseille a quitte le chat.
+[13:25:40] [13:25:40] [Admin_Marseille] : Admin_Marseille (127.0.0.1) a rejoint le chat.
+[13:25:44] [13:25:44] [SERVEUR] : Admin_Marseille a quitte le chat.
+[13:25:49] [13:25:49] [SERVEUR] : Admin_Rennes a quitte le chat.
+[13:25:54] [13:25:54] [SERVEUR] : Admin_Grenoble a quitte le chat.
